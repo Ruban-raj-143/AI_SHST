@@ -1,0 +1,178 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.3  24780 14948 ?        Ss   15:20   0:00 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    15:20   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    15:20   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/0:0H-events_highpri]
+root          12  0.0  0.0      0     0 ?        I    15:20   0:00 [kworker/u16:0-flush-254:0]
+root          13  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-mm_percpu_wq]
+root          14  0.0  0.0      0     0 ?        S    15:20   0:00 [ksoftirqd/0]
+root          15  0.0  0.0      0     0 ?        I    15:20   0:00 [rcu_sched]
+root          16  0.0  0.0      0     0 ?        S    15:20   0:00 [rcu_exp_par_gp_kthread_worker/0]
+root          17  0.0  0.0      0     0 ?        S    15:20   0:00 [rcu_exp_gp_kthread_worker]
+root          18  0.0  0.0      0     0 ?        S    15:20   0:00 [migration/0]
+root          19  0.0  0.0      0     0 ?        S    15:20   0:00 [cpuhp/0]
+root          20  0.0  0.0      0     0 ?        S    15:20   0:00 [cpuhp/1]
+root          21  0.0  0.0      0     0 ?        S    15:20   0:00 [migration/1]
+root          22  0.0  0.0      0     0 ?        S    15:20   0:00 [ksoftirqd/1]
+root          24  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/1:0H-events_highpri]
+root          25  0.0  0.0      0     0 ?        S    15:20   0:00 [cpuhp/2]
+root          26  0.0  0.0      0     0 ?        S    15:20   0:00 [migration/2]
+root          27  0.0  0.0      0     0 ?        S    15:20   0:00 [ksoftirqd/2]
+root          29  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/2:0H-events_highpri]
+root          30  0.0  0.0      0     0 ?        S    15:20   0:00 [cpuhp/3]
+root          31  0.0  0.0      0     0 ?        S    15:20   0:00 [migration/3]
+root          32  0.0  0.0      0     0 ?        S    15:20   0:00 [ksoftirqd/3]
+root          34  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/3:0H-events_highpri]
+root          38  0.0  0.0      0     0 ?        S    15:20   0:00 [kdevtmpfs]
+root          39  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-inet_frag_wq]
+root          40  0.0  0.0      0     0 ?        I    15:20   0:00 [rcu_tasks_kthread]
+root          41  0.0  0.0      0     0 ?        I    15:20   0:00 [rcu_tasks_rude_kthread]
+root          42  0.0  0.0      0     0 ?        I    15:20   0:00 [rcu_tasks_trace_kthread]
+root          43  0.0  0.0      0     0 ?        S    15:20   0:00 [kauditd]
+root          44  0.0  0.0      0     0 ?        S    15:20   0:00 [khungtaskd]
+root          45  0.0  0.0      0     0 ?        S    15:20   0:00 [oom_reaper]
+root          46  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-writeback]
+root          47  0.0  0.0      0     0 ?        S    15:20   0:00 [kcompactd0]
+root          48  0.0  0.0      0     0 ?        SN   15:20   0:00 [ksmd]
+root          49  0.0  0.0      0     0 ?        SN   15:20   0:00 [khugepaged]
+root          50  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-kblockd]
+root          51  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-blkcg_punt_bio]
+root          52  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-kintegrityd]
+root          55  0.0  0.0      0     0 ?        S<   15:20   0:00 [pr/ttyAMA-1]
+root          56  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-tpm_dev_wq]
+root          57  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-edac-poller]
+root          58  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-devfreq_wq]
+root          59  0.0  0.0      0     0 ?        S    15:20   0:00 [watchdogd]
+root          60  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-quota_events_unbound]
+root          61  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/0:1H-kblockd]
+root          62  0.0  0.0      0     0 ?        S    15:20   0:00 [kswapd0]
+root          63  0.0  0.0      0     0 ?        I    15:20   0:00 [kdamond.0]
+root          67  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-kthrotld]
+root          68  0.0  0.0      0     0 ?        S    15:20   0:00 [irq/49-ACPI:Ged]
+root          69  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-acpi_thermal_pm]
+root          70  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-mld]
+root          71  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-ipv6_addrconf]
+root          72  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/1:1H-kblockd]
+root          73  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-kstrp]
+root          80  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/u17:0]
+root         114  0.0  0.0      0     0 ?        I    15:20   0:00 [kworker/u16:3-kvfree_rcu_reclaim]
+root         176  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/2:1H-kblockd]
+root         178  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/3:1H-kblockd]
+root         266  0.0  0.0      0     0 ?        S    15:20   0:00 [jbd2/vda3-8]
+root         267  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-ext4-rsv-conversion]
+root         292  0.0  0.0      0     0 ?        S    15:20   0:00 [hwrng]
+root         332  0.0  0.4  50224 18064 ?        Ss   15:20   0:00 /usr/lib/systemd/systemd-journald
+systemd+     364  0.0  0.1  89884  7516 ?        Ssl  15:20   0:00 /usr/lib/systemd/systemd-timesyncd
+root         367  0.0  0.1  15664  6100 ?        Ss   15:20   0:00 /usr/lib/systemd/systemd-userdbd
+root         372  0.0  0.3  38848 12492 ?        Ss   15:20   0:00 /usr/lib/systemd/systemd-udevd
+root         378  0.0  0.0      0     0 ?        S    15:20   0:00 [psimon]
+root         382  0.0  0.0      0     0 ?        S    15:20   0:00 [psimon]
+root         455  0.0  0.0      0     0 ?        S    15:20   0:00 [scsi_eh_0]
+root         456  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-scsi_tmf_0]
+root         457  0.0  0.0      0     0 ?        S    15:20   0:00 [usb-storage]
+root         458  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-uas]
+root         509  0.0  0.1   8408  6180 ?        Ss   15:20   0:00 /usr/sbin/haveged --Foreground --verbose=1
+root         559  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-rpciod]
+root         560  0.0  0.0      0     0 ?        I<   15:20   0:00 [kworker/R-xprtiod]
+root         562  0.0  0.1 310028  7420 ?        Ssl  15:20   0:00 /usr/libexec/accounts-daemon
+message+     564  0.0  0.1  10384  6752 ?        Ss   15:20   0:00 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+polkitd      566  0.0  0.2 383836 10344 ?        Ssl  15:20   0:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+root         567  0.0  0.1  15652  4220 ?        Ssl  15:20   0:00 /usr/sbin/qemu-ga
+root         568  0.0  0.0   7112  2728 ?        Ss   15:20   0:00 /usr/sbin/cron -f
+root         574  0.0  0.2  18372  8908 ?        Ss   15:20   0:00 /usr/lib/systemd/systemd-logind
+root         601  0.0  0.4 340896 20012 ?        Ssl  15:20   0:00 /usr/sbin/NetworkManager --no-daemon
+root         614  0.0  0.3 398524 12880 ?        Ssl  15:20   0:00 /usr/sbin/ModemManager
+root         669  0.0  0.1 382204  7568 ?        SLsl 15:20   0:00 /usr/sbin/lightdm
+root         680  0.4  3.5 418936 141824 tty7    Ssl+ 15:20   0:13 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+root         681  0.0  0.0   7852  2280 tty1     Ss+  15:20   0:00 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+root         682  0.0  0.0   7464  2516 ?        Ss+  15:20   0:00 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d --keep-baud 115200,57600,38400,9600 - vt220
+root         711  0.0  0.0      0     0 ?        S    15:20   0:00 [psimon]
+rtkit        740  0.0  0.0  21512  2824 ?        SNsl 15:20   0:00 /usr/libexec/rtkit-daemon
+root         807  0.0  0.2 173180  8696 ?        Sl   15:20   0:00 lightdm --session-child 13 24
+rubanraj     835  0.0  0.3  23244 13044 ?        Ss   15:20   0:00 /usr/lib/systemd/systemd --user
+rubanraj     837  0.0  0.1  23796  4076 ?        S    15:20   0:00 (sd-pam)
+rubanraj     857  0.0  0.1   9280  5524 ?        Ss   15:20   0:00 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+rubanraj     858  0.0  0.3 103772 12284 ?        S<sl 15:20   0:00 /usr/bin/pipewire
+rubanraj     860  0.0  0.2 184268 10584 ?        SLsl 15:20   0:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+rubanraj     861  0.0  0.0   7228  3452 ?        Ss   15:20   0:00 /usr/bin/mpris-proxy
+rubanraj     862  0.0  0.4 486248 19556 ?        S<sl 15:20   0:00 /usr/bin/wireplumber
+rubanraj     863  0.0  0.1  85276  4912 ?        Ssl  15:20   0:00 /usr/bin/pipewire -c filter-chain.conf
+rubanraj     864  0.0  0.2 101276  9116 ?        S<sl 15:20   0:00 /usr/bin/pipewire-pulse
+rubanraj     880  0.0  0.9 428304 37836 ?        Ssl  15:20   0:00 xfce4-session
+rubanraj     954  0.0  0.1 381552  7204 ?        Ssl  15:20   0:00 /usr/libexec/at-spi-bus-launcher
+rubanraj     960  0.0  0.1   8820  4640 ?        S    15:20   0:00 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 13 --address=unix:path=/run/user/1000/at-spi/bus_0
+rubanraj     970  0.0  0.1 170548  7780 ?        Sl   15:20   0:00 /usr/libexec/at-spi2-registryd --use-gnome-session
+rubanraj     978  0.0  0.0  10508  1940 ?        Ss   15:20   0:00 /usr/bin/ssh-agent -s
+rubanraj     987  0.0  0.0  89864  3700 ?        SLsl 15:20   0:00 /usr/bin/gpg-agent --supervised
+rubanraj     990  0.1  3.5 736640 142772 ?       Sl   15:20   0:03 xfwm4
+rubanraj     995  0.0  0.2 314040  8352 ?        Ssl  15:20   0:00 /usr/libexec/gvfsd
+rubanraj    1001  0.0  0.1 399788  7440 ?        Sl   15:20   0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+rubanraj    1019  0.0  0.7 354500 29228 ?        Sl   15:20   0:00 xfsettingsd
+rubanraj    1025  0.0  0.1 166152  6036 ?        Ssl  15:20   0:00 /usr/libexec/dconf-service
+rubanraj    1026  0.0  1.3 521096 54268 ?        Sl   15:20   0:00 xfce4-panel
+rubanraj    1032  0.0  0.6 426180 27416 ?        Sl   15:20   0:00 Thunar --daemon
+rubanraj    1042  0.0  1.5 481548 60836 ?        Sl   15:20   0:00 xfdesktop
+rubanraj    1047  0.0  1.1 450320 44088 ?        Sl   15:20   0:00 /usr/lib/aarch64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/aarch64-linux-gnu/xfce4/panel/plugins/libwhiskermenu.so 1 16777223 whiskermenu Whisker Menu Show a menu to easily access installed applications
+rubanraj    1052  0.0  0.6 426656 27924 ?        Sl   15:20   0:00 /usr/lib/aarch64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/aarch64-linux-gnu/xfce4/panel/plugins/libsystray.so 14 16777229 systray Status Tray Plugin Provides status notifier items (application indicators) and legacy systray items
+rubanraj    1053  0.3  0.7 278796 29684 ?        Sl   15:20   0:10 /usr/lib/aarch64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/aarch64-linux-gnu/xfce4/panel/plugins/libgenmon.so 15 16777230 genmon Generic Monitor Show output of a command.
+rubanraj    1054  0.0  1.0 364764 40464 ?        Sl   15:20   0:00 /usr/lib/aarch64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/aarch64-linux-gnu/xfce4/panel/plugins/libpulseaudio-plugin.so 16 16777231 pulseaudio PulseAudio Plugin Adjust the audio volume of the PulseAudio sound system
+rubanraj    1055  0.0  0.9 429672 38128 ?        Sl   15:20   0:00 /usr/lib/aarch64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/aarch64-linux-gnu/xfce4/panel/plugins/libnotification-plugin.so 17 16777232 notification-plugin Notification Plugin Notification plugin for the Xfce panel
+rubanraj    1056  0.0  0.9 290604 38296 ?        Sl   15:20   0:00 /usr/lib/aarch64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/aarch64-linux-gnu/xfce4/panel/plugins/libxfce4powermanager.so 18 16777233 power-manager-plugin Power Manager Plugin Display the battery levels of your devices and control the brightness of your display
+rubanraj    1061  0.0  0.9 429932 38332 ?        Sl   15:20   0:00 /usr/lib/aarch64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/aarch64-linux-gnu/xfce4/panel/plugins/libactions.so 2200 16777234 actions Action Buttons Log out, lock or other system actions
+rubanraj    1088  0.0  0.9 438408 39624 ?        Ssl  15:20   0:00 /usr/lib/aarch64-linux-gnu/xfce4/notifyd/xfce4-notifyd
+root        1099  0.0  0.2 320352 10876 ?        Ssl  15:20   0:00 /usr/libexec/upowerd
+rubanraj    1101  0.0  1.0  70896 41500 ?        S    15:20   0:00 /usr/bin/python3 /usr/share/system-config-printer/applet.py
+rubanraj    1111  0.0  0.5 411168 20112 ?        Sl   15:20   0:00 xfce4-power-manager
+rubanraj    1114  0.0  1.1 591720 44340 ?        Sl   15:20   0:00 nm-applet
+rubanraj    1121  0.0  0.1 309572  6868 ?        Sl   15:20   0:00 /usr/libexec/geoclue-2.0/demos/agent
+rubanraj    1130  0.0  0.2 531600  9160 ?        Sl   15:20   0:00 xiccd
+rubanraj    1136  0.0  0.9 287548 37740 ?        Sl   15:20   0:00 xfce4-screensaver
+rubanraj    1143  0.5  1.7 626120 71976 ?        Sl   15:20   0:14 /usr/bin/kdeconnectd
+rubanraj    1151  0.0  0.0  13044  2052 ?        Ssl  15:20   0:00 xcape -e Super_L Control_L Escape
+rubanraj    1157  0.0  1.5 612528 63048 ?        Sl   15:20   0:00 /usr/bin/python3 /usr/bin/blueman-applet
+rubanraj    1158  0.0  0.4 269964 19016 ?        Sl   15:20   0:00 /usr/libexec/polkit-mate-authentication-agent-1
+colord      1162  0.0  0.3 319060 15452 ?        Ssl  15:20   0:00 /usr/libexec/colord
+rubanraj    1209  0.0  3.1 620164 124520 ?       Ssl  15:20   0:00 /usr/bin/spice-vdagent
+root        1253  0.0  0.2  95800  8180 ?        Ssl  15:20   0:01 /usr/sbin/spice-vdagentd -x
+rubanraj    1270  0.0  0.2 392340 11564 ?        Ssl  15:20   0:00 /usr/libexec/gvfs-udisks2-volume-monitor
+root        1274  0.0  0.3 482424 14408 ?        Ssl  15:20   0:00 /usr/libexec/udisks2/udisksd
+rubanraj    1280  0.0  0.5 562148 20124 ?        Ssl  15:20   0:00 /usr/libexec/xdg-desktop-portal
+rubanraj    1293  0.0  0.1 310396  7448 ?        Ssl  15:20   0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+rubanraj    1298  0.0  0.1 309804  6800 ?        Ssl  15:20   0:00 /usr/libexec/xdg-permission-store
+rubanraj    1311  0.0  0.1 308860  6772 ?        Ssl  15:20   0:00 /usr/libexec/gvfs-goa-volume-monitor
+rubanraj    1313  0.0  0.1 541120  7360 ?        Ssl  15:20   0:00 /usr/libexec/xdg-document-portal
+root        1323  0.0  0.0   2508  1648 ?        Ss   15:20   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+rubanraj    1327  0.0  0.1 309092  7040 ?        Ssl  15:20   0:00 /usr/libexec/gvfs-mtp-volume-monitor
+rubanraj    1328  0.0  0.5 484472 20468 ?        Ssl  15:20   0:00 /usr/libexec/xdg-desktop-portal-gtk
+rubanraj    1334  0.0  0.2 391156  8904 ?        Ssl  15:20   0:00 /usr/libexec/gvfs-afc-volume-monitor
+rubanraj    1356  0.0  0.4 383016 19804 ?        Ssl  15:20   0:00 /usr/libexec/bluetooth/obexd
+rubanraj    1402  0.0  0.1 169900  6788 ?        Ssl  15:20   0:00 /usr/libexec/gvfsd-metadata
+rubanraj    1406  0.0  0.2 535736  9300 ?        Sl   15:20   0:00 /usr/libexec/gvfsd-trash --spawner :1.24 /org/gtk/gvfs/exec_spaw/0
+rubanraj    4308  0.6  1.5 817840 62256 ?        Sl   15:26   0:15 /usr/bin/qterminal
+rubanraj    4315  0.0  0.1  11000  6144 pts/0    Ss   15:26   0:01 /usr/bin/zsh
+root       10575  0.0  0.0      0     0 ?        I    15:39   0:00 [kworker/2:1-mm_percpu_wq]
+root       12395  0.0  0.0      0     0 ?        I    15:42   0:00 [kworker/3:1-events]
+root       13309  0.0  0.0      0     0 ?        I    15:44   0:00 [kworker/0:1-events]
+root       15439  0.0  0.0      0     0 ?        I    15:49   0:00 [kworker/1:1-events]
+root       16330  0.0  0.0      0     0 ?        I    15:50   0:00 [kworker/u16:2-ext4-rsv-conversion]
+root       18221  0.0  0.0      0     0 ?        I    15:54   0:00 [kworker/1:0-mm_percpu_wq]
+root       18409  0.0  0.0      0     0 ?        I    15:55   0:00 [kworker/3:2-mm_percpu_wq]
+root       18538  0.0  0.0      0     0 ?        I    15:55   0:00 [kworker/0:2-events]
+root       19104  0.0  0.0      0     0 ?        I    15:56   0:00 [kworker/2:0-events]
+root       20941  0.0  0.0      0     0 ?        I    16:00   0:00 [kworker/1:2-events]
+root       21022  0.0  0.0      0     0 ?        I    16:00   0:00 [kworker/0:0-events]
+root       21071  0.0  0.0      0     0 ?        I    16:00   0:00 [kworker/3:0-mm_percpu_wq]
+root       21962  0.0  0.0      0     0 ?        I    16:02   0:00 [kworker/2:2-events]
+root       22203  0.0  0.1  16192  6020 ?        S    16:03   0:00 systemd-userwork: waiting...
+root       22204  0.0  0.1  16192  6028 ?        S    16:03   0:00 systemd-userwork: waiting...
+root       22205  0.0  0.1  16192  6032 ?        S    16:03   0:00 systemd-userwork: waiting...
+rubanraj   22611  0.0  0.1 308672  6632 ?        Ssl  16:03   0:00 /usr/lib/aarch64-linux-gnu/xfce4/xfconf/xfconfd
+rubanraj   23494  0.0  0.0   7220  3376 pts/0    S+   16:05   0:00 /bin/bash /usr/local/bin/ai-shst full
+rubanraj   23495  0.0  0.0   7220  3444 pts/0    S+   16:05   0:00 /bin/bash ./ai_shst.sh
+rubanraj   23506  0.0  0.0   7220  3436 pts/0    S+   16:05   0:00 /bin/bash ./scanner.sh
+rubanraj   23510  0.0  0.0   9384  3916 pts/0    R+   16:05   0:00 ps aux

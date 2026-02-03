@@ -1,0 +1,29 @@
+AI-SHST SECURITY REPORT
+=============================
+Date: 2026-02-03 16:05:38
+
+Detected Ports Analysis:
+PORT	RISK_LEVEL	SCORE
+---------------------------------
+1716	SUSPICIOUS		50
+---------------------------------
+System Risk Score : 50
+System Threat Level : MEDIUM RISK
+=================================
+
+
+AI SYSTEM ANALYSIS REPORT
+=============================
+Date: 2026-02-03 16:05:39
+
+Detected Threats:
+TYPE	NAME	LEVEL	SCORE
+---------------------------------
+PROCESS	nc	SUSPICIOUS	60
+PROCESS	nc	SUSPICIOUS	60
+PROCESS	nc	SUSPICIOUS	60
+
+---------------------------------
+Final Risk Score : 180
+Final Threat Level : MEDIUM RISK
+=================================
